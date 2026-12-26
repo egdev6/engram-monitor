@@ -5,10 +5,14 @@ import { useThemeStore } from './store';
 function getStoredTheme(): 'light' | 'dark' | undefined {
   try {
     const raw = localStorage.getItem('app-theme');
-    if (!raw) return undefined;
+    if (!raw) {
+      return undefined;
+    }
     const parsed = JSON.parse(raw);
     const value = parsed.state?.theme;
-    if (value === 'light' || value === 'dark') return value;
+    if (value === 'light' || value === 'dark') {
+      return value;
+    }
   } catch {
     // Malformed JSON or storage unavailable
   }

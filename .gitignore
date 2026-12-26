@@ -29,6 +29,8 @@ dist-ssr
 package-lock.json
 pnpm-lock.yaml
 *-workspace.yaml
+!pnpm-workspace.yaml
+!pnpm-lock.yaml
 
 *storybook.log
 

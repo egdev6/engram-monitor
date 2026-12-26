@@ -1,7 +1,7 @@
 {
   "compilerOptions": {
     "composite": true,
-		"skipLibCheck": true,
+    "skipLibCheck": true,
     "module": "ESNext",
     "moduleResolution": "bundler",
     "resolveJsonModule": true,
@@ -10,5 +10,5 @@
     "outDir": "./dist",
     "strict": true
   },
-  "include": ["vite.config.ts", "src/mocks/*.ts", "src/mocks/**/*.json"],
+  "include": ["vite.config.ts", "src/mocks/*.ts", "src/mocks/**/*.json"]
 }
